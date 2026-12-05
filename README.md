@@ -2,6 +2,8 @@
 
 Part-of-speech tagger for Arabic built from scratch (counting + Viterbi), trained on UD Arabic-PADT.
 
+**Live Demo:** https://arabic-pos-hmm.streamlit.app/
+
 ## Features
 - **Trained from scratch**: Estimates initial ($\pi$), transition ($A$), and emission ($B$) probabilities in log-space directly from CoNLL-U sentences.
 - **Viterbi decoding**: Finds the globally optimal UPOS tag sequence for an Arabic sentence.
